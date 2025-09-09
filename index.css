@@ -1,0 +1,55 @@
+
+/* tag comentario */
+/* podemos selecionar uma tag pelo nome, pelo (identificar único ou pela classe.) */
+body{
+    /* altera a cor do fundo do site  */
+    background-color: rgba(222, 184, 135, 0.493);
+    /* faz com que a imagem não se repita  */
+    background-repeat: no-repeat;
+    /* faz com que a imagem cubra o epaço do site  */
+    background-size: cover;
+    background-image:url( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPjB60o_UzEeI7N6y7v6qYzyAMsePrStTHEQ&s;)
+    
+}
+
+p{
+    color: rgba(255, 0, 0, 0.966);
+}
+/* sempre que chamamos uma tag pelo id, adicionamos o sinal de "#" no inicio */
+#brunogk{
+color: yellowgreen;
+}
+/* sempre chamamos uma tag pela classe adicionamos o sinal de "." no inicio */
+.titulo{
+    /* adiciona um sublinhado ao texto */
+text-decoration: underline;
+/* altera o tamanho da fonte, medidas em (px, rem) */
+font-size: 1.6rem;
+/* seleciona a familia da fonte  */
+font-family: Arial, Helvetica, sans-serif;
+/* altera o nivel da negrito da fonte */
+font-weight: 400;
+}
+
+img{
+    /* altera a altuta da imagem */
+    height: 400px; ;
+    /* altera a largura da imagem */
+    width: 100%; ;
+}
+ul{
+    
+    /* altera o estilo da lista */
+    list-style: none;
+    display: flex;
+    li{
+padding:10px ;
+background-color: aquamarine;
+gap: 10px;
+       
+        a{
+            color: chartreuse;
+            text-decoration: none;
+        }
+    }
+}
